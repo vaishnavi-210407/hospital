@@ -1,0 +1,240 @@
+* {
+    font-family: 'Open Sans Condensed', sans-serif;
+}
+
+:root {
+    --color-primary: #009dff;
+    --color-secondary: #000000;
+    --color-grey: #808080;
+    --color-red: #de1c13;
+    --color-light-blue: #F3F7FF;
+}
+
+.appoint-btn {
+    background-color: var(--color-red);
+}
+
+.healthcare {
+    background-color: var(--color-light-blue);
+}
+
+/* .hospital {
+    margin-top: 50px;
+} */
+
+/* .join {
+    font-size: 55px;
+} */
+
+.top-para,
+.lead,
+.happy {
+    color: var(--color-grey);
+}
+
+.nav-link:hover {
+    color: var(--color-red);
+}
+
+.contact {
+    color: var(--color-primary) !important;
+}
+
+.principles {
+    font-size: 12px;
+    color: var(--color-grey);
+}
+
+.india,
+.proffesional,
+.specializing {
+    color: var(--color-grey);
+}
+
+.line::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    background-color: var(--color-primary);
+    top: 13px;
+    position: absolute;
+}
+
+.card-image {
+    position: relative;
+}
+
+.supply {
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+}
+
+/* 
+.proffesional {
+    font-size: 12px;
+} */
+
+.vision-card {
+    position: relative;
+}
+
+.right-arrow {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.card-line {
+    width: 100%;
+    height: 1px;
+    background-color: #f2f2f2;
+}
+
+.black-bg {
+    background-color: #282828;
+}
+
+.bg {
+    background-color: #e9f6fe;
+}
+
+.grey {
+    color: grey;
+}
+
+.card,.vision-card {
+    height: 100%;
+    box-shadow: 0 1px 10px lightgrey;
+}
+
+.card:hover,.vision-card:hover {
+    box-shadow: 0 1px 10px grey;
+}
+
+.blue-bg {
+    background-image: url(../images/Rectangle-bg.png);
+}
+
+.grey-line {
+    width: 100%;
+    height: 2px;
+    background-color: #F0F0F0;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #d54c4c;
+    color: #ffffff;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+}
+
+.icon:hover {
+    background-color: #bb2d3b;
+    cursor: pointer;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    font-size: 18px;
+    /* background: #444; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    /* width: 100%; */
+    /* height: 100%; */
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
+
+.gb {
+    border: 1px solid #dddddd;
+}
+
+.bg-image {
+    background-image: url(../images/blue-bg.png);
+    background-size: cover;
+    text-align: center;
+    width: 100%;
+    padding: 100px 0;
+    /* position: relative; */
+}
+
+.appoint-form {
+    /* position: absolute; */
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.form-row input,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.submit-btn {
+    background-color: #d72115;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.submit-btn:hover {
+    background-color: #c51b10;
+}
+
+.submit-btn::after {
+    content: "→";
+    font-size: 16px;
+    margin-left: 5px;
+}
+
+.call {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cursor {
+    cursor: pointer;
+}
